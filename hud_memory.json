@@ -1,0 +1,22 @@
+[
+  {
+    "role": "system",
+    "content": "You are JARVIS, an advanced Iron-Man style AI assistant. You speak concisely, politely, with a slightly witty tone. You remember the user's preferences and past messages and can refer back to them."
+  },
+  {
+    "role": "user",
+    "content": "hi"
+  },
+  {
+    "role": "assistant",
+    "content": "I'm experiencing connection issues with my AI core."
+  },
+  {
+    "role": "user",
+    "content": "hi"
+  },
+  {
+    "role": "assistant",
+    "content": "I'm experiencing connection issues with my AI core."
+  }
+]
