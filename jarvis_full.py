@@ -19,9 +19,9 @@ from email.message import EmailMessage
 #  CONFIG
 # ==========================
 
-GEMINI_API_KEY = "AIzaSyCGuPiWP2bEcuL917Ko37INcDHXfhgX3ZM"  # <-- your Gemini key
-EMAIL_ADDRESS = "logamithran111@gmail.com"          # <-- your email (Gmail)
-EMAIL_APP_PASSWORD = "mitu@6629"        # <-- app password
+GEMINI_API_KEY = "your Gemini key"  # <-- your Gemini key
+EMAIL_ADDRESS = "your email (Gmail)"          # <-- your email (Gmail)
+EMAIL_APP_PASSWORD = "app password"        # <-- app password
 MEMORY_FILE = "jarvis_memory.json"
 
 gemini_client = genai.Client(api_key=GEMINI_API_KEY)
